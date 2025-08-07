@@ -8,6 +8,6 @@ package logica;
  *
  * @author amate
  */
-public class Tareas {
+public class TareasProyectos {
     
 }

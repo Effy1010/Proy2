@@ -1,0 +1,95 @@
+
+package logica;
+
+import java.time.LocalDate;
+
+/**
+ *
+ * @author amate
+ */
+public abstract class Persona {
+    
+    protected int cedula;
+    protected String nombre;
+    protected String direccion;
+    protected LocalDate fechaNac;
+    protected LocalDate fechaIngreso;
+    protected int telefono;
+    protected String email;
+
+
+    public Persona() {
+    }
+
+    public Persona(int cedula, String nombre, String direccion, LocalDate fechaNac, int telefono, String email) {
+        this.cedula = cedula;
+        this.nombre = nombre;
+        this.direccion = direccion;
+        this.fechaNac = fechaNac;
+        this.telefono = telefono;
+        this.email = email;
+    }
+
+
+    public int getCedula() {
+        return cedula;
+    }
+
+    public void setCedula(int cedula) {
+        this.cedula = cedula;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getDireccion() {
+        return direccion;
+    }
+
+    public void setDireccion(String direccion) {
+        this.direccion = direccion;
+    }
+
+    public LocalDate getFechaNac() {
+        return fechaNac;
+    }
+
+    public void setFechaNac(LocalDate fechaNac) {
+        this.fechaNac = fechaNac;
+    }
+
+    public LocalDate getFechaIngreso() {
+        return fechaIngreso;
+    }
+
+    public void setFechaIngreso(LocalDate fechaIngreso) {
+        this.fechaIngreso = fechaIngreso;
+    }
+
+    public int getTelefono() {
+        return telefono;
+    }
+
+    public void setTelefono(int telefono) {
+        this.telefono = telefono;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+  
+    public abstract String mostrarInformacion();
+} 
+  
+
+
