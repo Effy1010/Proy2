@@ -8,6 +8,6 @@ package Datos;
  *
  * @author amate
  */
-public class Colaborador {
+public class AlmacenamientoPuestos {
     
 }
