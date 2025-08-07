@@ -4,9 +4,14 @@
  */
 package vista;
 
+import java.awt.Image;
+import java.awt.Toolkit;
+
 /**
  *
- * @author amate
+ * @author Fabricio PC
+ * @author Estafania Mendez
+ * @author Ivan Ramirez
  */
 public class FrmPantallaPrincipal extends javax.swing.JFrame {
 
@@ -15,7 +20,20 @@ public class FrmPantallaPrincipal extends javax.swing.JFrame {
      */
     public FrmPantallaPrincipal() {
         initComponents();
+        setIconImage(getIconImage());
+        setLocationRelativeTo(null);
+        
+        
     }
+    
+            @Override
+    public final Image getIconImage() {
+        Image retValue = Toolkit.getDefaultToolkit().
+                getImage(getClass().getResource("/img/icon.png"));
+        return retValue;
+    }
+    
+
 
     /**
      * This method is called from within the constructor to initialize the form.
