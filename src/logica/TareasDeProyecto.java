@@ -17,7 +17,7 @@ public class TareasDeProyecto {
     private int duracion;         
     private EstadoTarea estado;   
     private int porcAvance;       
-    private int estoNoHaceNada;
+    
    
     public enum EstadoTarea {
         CREADA, INICIADA, EN_EJECUCION, REVISION, FINALIZADA
