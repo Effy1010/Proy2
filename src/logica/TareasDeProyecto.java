@@ -17,7 +17,7 @@ public class TareasDeProyecto {
     private int duracion;         
     private EstadoTarea estado;   
     private int porcAvance;       
-
+    private int estoNoHaceNada;
    
     public enum EstadoTarea {
         CREADA, INICIADA, EN_EJECUCION, REVISION, FINALIZADA
@@ -32,7 +32,7 @@ public class TareasDeProyecto {
         this.nomTarea = "";
         this.idColaborador = 0;
     }
-
+//assasasassaas
     public TareasDeProyecto(int idTarea, int idProyecto, String nomTarea, int idColaborador) {
         this();
         this.idTarea = idTarea;
@@ -110,5 +110,7 @@ public class TareasDeProyecto {
     public int getPorcAvance() {
         return porcAvance;
     }
+    
+    
 
 }
